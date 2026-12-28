@@ -1,0 +1,5 @@
+1. Existing app: Saved > Export backup; save JSON in iCloud Drive.
+2. Extract ZIP in iPhone Files.
+3. In your existing GitHub repository, replace the THREE files at root: index.html, sw.js, manifest.webmanifest. On a desktop upload/overwrite is easier. Commit to main.
+4. Check Actions > Pages deployment is green. Open your existing website URL. Reopen the iPhone Home Screen app after deploy.
+5. Favorites, notes and spaced review automatically import from v3 or v2 if browser storage is the same; new curriculum progress starts separately because lesson IDs changed.
